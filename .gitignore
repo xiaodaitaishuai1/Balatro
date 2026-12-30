@@ -1,0 +1,35 @@
+# 本地 IDE、构建缓存及发布包
+.idea/
+*.iml
+.gradle/
+.kotlin/
+local.properties
+build/
+/dist/
+*.apk
+*.aab
+*.zip
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# 本地签名与凭据
+*.jks
+*.keystore
+keystore.properties
+.env
+.env.*
+
+# 旧工作区副本和分析资料。Web 与 Android 共用 web/。
+/src/
+/assets/
+/analysis/
+
+# 运行时通过 JS 资源包加载的原始素材和分析数据
+/web/assets/images/
+/web/assets/fonts/*.ttf
+/web/assets/data/*.json
+/web/assets/sounds/manifest.json

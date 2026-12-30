@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">小丑牌</string>
+    <color name="table">#102D34</color>
+    <style name="GameTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/table</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>
